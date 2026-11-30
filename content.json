@@ -1639,7 +1639,15 @@
     "openings": [
       {
         "zh": "2027级生物学硕士研究生若干名",
-        "en": "2027级生物学博士研究生若干名"
+        "en": "Several 2027-entry Master's students in Biology"
+      },
+      {
+        "zh": "2027级生物学博士研究生若干名",
+        "en": "Several 2027-entry PhD students in Biology"
+      },
+      {
+        "zh": "博士后若干名（微生物组学 / 合成生物学 / 生物制造方向）",
+        "en": "Several Postdoctoral Fellows (Microbiomics / Synthetic Biology / Biomanufacturing)"
       }
     ],
     "video": "videos/recruitment/index.m3u8",
