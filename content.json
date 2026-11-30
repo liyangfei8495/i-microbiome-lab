@@ -5,15 +5,15 @@
     "taglineEn": "Intelligent Microecology and Bio-Manufacturing Laboratory"
   },
   "hero": {
-    "image": "images/plant_image2.jpg",
+    "image": "images/lab-life/lablife-1793883125060-7.jpg",
     "media": [
       {
         "type": "image",
-        "src": "images/plant_image2.jpg"
+        "src": "images/lab-life/lablife-1793883125060-7.jpg"
       },
       {
         "type": "image",
-        "src": "videos/IMG_5959.webp"
+        "src": "images/facilities/lab-preview.jpg"
       }
     ]
   },
