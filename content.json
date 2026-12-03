@@ -1645,6 +1645,56 @@
           "en": "Sources for text information: Southwest University of Science and Technology official website, Sina News public reports Image sources: Liang Yuanke, Ecological Farming Innovation Team, Southwest University of Science and Technology official website public reports"
         }
       ]
+    },
+    {
+      "id": "n-1796296971463",
+      "titleZh": "【学术交流】",
+      "titleEn": "",
+      "day": "3",
+      "month": "12",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "<div>为促进实验室科研交流，拓宽师生研究视野，智能微生态与生物制造实验室于2026年12月3日下午15:00，在西南科技大学东9 B2-22会议室组织学术报告交流会。本次报告邀请齐鲁工业大学陈向荣助理研究员（硕士生导师、泰山学者青年专家）主讲，实验室全体教师、博士后、博士及硕士研究生参加。</div>",
+          "en": ""
+        },
+        {
+          "type": "image",
+          "src": "https://liang-lab.cn/images/news/n-1796296971463-1.jpg"
+        },
+        {
+          "type": "text",
+          "zh": "<div><span>报告题目为宿主体内真菌毒素检测、鉴定、及防控机制研究（Mycotoxin Detection, Identification, Prevention and Control in the Host）。</span></div>",
+          "en": ""
+        },
+        {
+          "type": "image",
+          "src": "https://liang-lab.cn/images/news/n-1796296971463-3.jpg"
+        },
+        {
+          "type": "text",
+          "zh": "<div><span>陈向荣老师首先介绍了所在食药与环境分析研究室的两大研究方向：一是食药源性生物活性物质分析与应用，探究天然药物活性成分对产毒真菌的抑制效应与分子机制，开发绿色防霉制剂；二是生物性危害因子监测与综合防控技术，构建真菌毒素快速、高灵敏检测技术体系，配套研发综合防控策略。</span></div>",
+          "en": ""
+        },
+        {
+          "type": "image",
+          "src": ""
+        },
+        {
+          "type": "text",
+          "zh": "<div><span>报告过程中，陈向荣老师结合自身主持与参与的多项省部级、国家级、欧盟项目，分享了真菌毒素领域的研究思路、实验方案与成果转化思考，同时介绍了已发表论文、授权专利及研究生联合培养情况。参会师生认真聆听记录，并围绕真菌毒素检测方法、天然抑菌物质开发、风险防控等科学问题与报告人开展热烈交流研讨。</span></div>",
+          "en": ""
+        },
+        {
+          "type": "image",
+          "src": "https://liang-lab.cn/images/news/n-1796296971463-7.jpg"
+        },
+        {
+          "type": "text",
+          "zh": "<div><span>本次学术报告为实验室在真菌毒素、生物危害防控方向提供了新的参考思路，促进了跨校科研思想碰撞，对后续科研工作拓展与研究生培养具有积极意义。</span></div>",
+          "en": ""
+        }
+      ]
     }
   ],
   "join": {
