@@ -449,7 +449,17 @@
       "achZh": "本科期间获：\n（1）学业奖项：优秀毕业生1次、国家励志奖学金1次、校级一等奖学金3次、校级二等奖学金2次、三好学生1次、创新创业奖2次、学习优胜奖1次、军训优秀学员1次等十余项；\n（2）竞赛奖项：中国国际大学生创新大赛（2024）高教主赛道国赛铜奖、西华师范大学生命科学学院2024年度农业硕士专业学位研究生创新大赛三等奖、第六届全国高等院校数学能力挑战赛初赛一等奖决赛二等奖、第七届中青杯全国大学生数学建模竞赛一等奖、第八届中青杯全国大学生数学建模竞赛一等奖等十余项。",
       "achEn": "During my undergraduate studies, I received: \n(1) Academic awards: Outstanding Graduate once, National Encouragement Scholarship once, First-class University Scholarship three times, Second-class University Scholarship twice, ‘Three-Good’ Student once, Innovation & Entrepreneurship Award twice, Excellence in Study Award once, Outstanding Trainee in Military Training once, and more than ten other awards; \n(2) Competition awards: Bronze Medal in the National Finals of the China International College Students' Innovation and Entrepreneurship Competition (2024) main track, Third Prize in the 2024 Agricultural Master’s Professional Degree Innovation Competition at the School of Life Sciences, China West Normal University, First Prize in the Preliminary Round and Second Prize in the Finals of the 6th National College Math Ability Challenge, First Prize in the 7th Zhongqing Cup National College Students' Mathematical Modeling Competition, First Prize in the 8th Zhongqing Cup National College Students' Mathematical Modeling Competition, and more than ten other awards.",
       "recruitEn": "",
-      "introImage": "https://liang-lab.cn/images/members/1788266840210-8103.jpg"
+      "introImage": "https://liang-lab.cn/images/members/1788266840210-8103.jpg",
+      "gallery": [
+        {
+          "type": "video",
+          "src": "https://liang-lab.cn/videos/members/member-li-biology-lecture.mp4?v=20261225",
+          "poster": "https://liang-lab.cn/images/members/member-li-video-cover.jpg?v=20261225",
+          "creditZh": "西南科大生命学院《求真不怕路远，扎根才有答案丨生物学大讲堂第二期专访——李杨飞》",
+          "creditEn": "College of Life Sciences and Agronomy & Forestry, SWUST — \"Seeking Truth Beyond Distance, Taking Root for Answers: Biology Lecture Hall Episode 2, An Interview with Li Yangfei\"",
+          "link": "https://mp.weixin.qq.com/s?__biz=MjM5MjY4NzkxNw==&mid=2454384695&idx=1&sn=cb6bdcb0cf30b9b6d82f028aca2b8b67&chksm=b02a6f6d47451eb58db76bfed209441d5b4945bddb1666d9d4ad1576b339733d30165d27f9f2&mpshare=1&scene=1&srcid=1221xxuLMmFxSHctMvBx7Wnp&sharer_shareinfo=a66ad9ad93a9cbd41b51ef82524cfb15&sharer_shareinfo_first=22bc6ac1dcc2c28fa2939641ec65f4a6#rd"
+        }
+      ]
     },
     {
       "id": "member-liuyang",
@@ -1814,6 +1824,51 @@
           "type": "text",
           "zh": "本次学术交流搭建了良好的学科沟通平台，拓宽了实验室师生在微生物生态、智能生物制造、传统发酵创新领域的科研视野，为实验室跨领域研究创新、产学研融合发展提供了新思路与新方向。",
           "en": "This academic exchange established a valuable platform for interdisciplinary communication, broadened the lab's horizons in microbial ecology, intelligent biomanufacturing, and traditional fermentation innovation, and provided new ideas and directions for cross-disciplinary research and industry-university-research integration."
+        }
+      ]
+    },
+    {
+      "id": "n-1798166357965",
+      "titleZh": "【学术交流】智能微生态与生物制造实验室邀请彭浩然博士作学术报告",
+      "titleEn": "[Academic Exchange] i-Microbiome Lab Invites Dr. Peng Haoran to Deliver an Academic Talk",
+      "day": "21",
+      "month": "12",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "2026年12月21日（周一）10:30，智能微生态与生物制造实验室在西南科技大学东9 B2-22会议室举行博士学术报告。实验室特邀彭浩然博士作题为「小麦中活跃 Helitron 转座子家族的研究」的专题报告，实验室教师、博士后、博士生与硕士生参加交流学习。",
+          "en": "At 10:30 a.m. on Monday, December 21, 2026, the i-Microbiome Lab held a doctoral academic talk in Room B2-22, Building East 9, Southwest University of Science and Technology. Dr. Peng Haoran was invited to deliver a talk entitled \"Research on Active Helitron Transposon Families in Wheat\". Faculty, postdoctoral fellows, PhD students, and master's students of the lab attended the session."
+        },
+        {
+          "type": "image",
+          "src": "https://liang-lab.cn/images/news/penghaoran-20261221-1.jpg?v=20261225"
+        },
+        {
+          "type": "image",
+          "src": "https://liang-lab.cn/images/news/penghaoran-20261221-2.jpg?v=20261225"
+        },
+        {
+          "type": "text",
+          "zh": "报告以转座子（Transposable element, TE，又称跳跃基因）的基本概念切入，回顾了 Barbara McClintock 的发现及转座子在基因组演化中的意义，进而聚焦小麦中活跃的 Helitron 转座子家族。报告围绕植物转座子动态、基因组可塑性与小 RNA 介导的表观遗传调控展开，重点探讨转座子激活及基因捕获对基因表达与环境适应的影响，展示了植物基因组学与表观遗传学领域的前沿研究思路。",
+          "en": "The talk opened with the basic concept of transposable elements (TEs, or jumping genes), revisiting Barbara McClintock's discovery and the significance of TEs in genome evolution, before focusing on active Helitron transposon families in wheat. Centering on plant transposon dynamics, genome plasticity, and small-RNA-mediated epigenetic regulation, Dr. Peng discussed how transposon activation and gene capture influence gene expression and environmental adaptation, presenting cutting-edge perspectives in plant genomics and epigenetics."
+        },
+        {
+          "type": "image",
+          "src": "https://liang-lab.cn/images/news/penghaoran-20261221-3.jpg?v=20261225"
+        },
+        {
+          "type": "text",
+          "zh": "彭浩然博士，植物基因组学与表观遗传学研究者，日内瓦大学（瑞士）分子生物学博士，现任德国马克斯·普朗克分子植物生理研究所博士后研究员（Claudia Köhler 院士团队）。主要从事植物转座子动态、基因组可塑性与小 RNA 介导的表观遗传调控研究，聚焦转座子激活及基因捕获对基因表达与环境适应的影响，参与开发多款生物学软件，以第一作者在 Nature Plants、New Phytologist 等期刊发表论文多篇。曾获国家公派留学生资格、研究生国家奖学金，现任 Plant Physiology 助理特写编辑。",
+          "en": "Dr. Peng Haoran is a researcher in plant genomics and epigenetics. He earned his Ph.D. in Molecular Biology at the University of Geneva (Switzerland) and is currently a postdoctoral researcher at the Max Planck Institute for Molecular Plant Physiology in Germany (in the group of Prof. Claudia Köhler). His work addresses plant transposon dynamics, genome plasticity, and small-RNA-mediated epigenetic regulation, with a focus on how transposon activation and gene capture affect gene expression and environmental adaptation. He has contributed to the development of multiple biological software tools and has published several first-author papers in journals including Nature Plants and New Phytologist. He was awarded a Chinese Government Scholarship for Overseas Study and the National Graduate Scholarship, and serves as an Assistant Features Editor for Plant Physiology."
+        },
+        {
+          "type": "image",
+          "src": "https://liang-lab.cn/images/news/penghaoran-20261221-4.jpg?v=20261225"
+        },
+        {
+          "type": "text",
+          "zh": "报告结束后，在场师生围绕转座子调控机制、小麦基因组研究及表观遗传分析方法等问题与彭浩然博士展开讨论。本次学术交流为实验室在植物基因组、转座子与微生物互作等方向的交叉研究提供了新的思路与参考。",
+          "en": "Following the talk, faculty and students engaged in discussions with Dr. Peng on the regulatory mechanisms of transposons, wheat genomics, and epigenetic analytical approaches. The exchange provided new perspectives and references for the lab's interdisciplinary research across plant genomics, transposon biology, and microbe–host interactions."
         }
       ]
     }
