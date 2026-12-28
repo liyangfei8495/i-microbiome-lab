@@ -12,13 +12,13 @@
       send: 'Send', close: 'Close', open: 'Open lab assistant', welcome: 'Hi! I can help you find members, news, software and research in this lab.',
       quick: ['Lab software', 'Principal Investigator', 'Recent talks', 'Contact us'],
       view: 'Open ↗', sections: 'Browse sections', more: 'Try another keyword or jump to:',
-      none: 'No exact match found.'
+      none: 'No exact match found.', thinking: 'Thinking…', aiNote: 'AI · based on lab data'
     } : {
       title: '实验室助手', sub: '基于站内内容 · 即问即答', placeholder: '问问实验室…',
       send: '发送', close: '关闭', open: '打开实验室助手', welcome: '你好！可以问我团队成员、最新动态、软件下载、研究方向和联系方式。',
       quick: ['实验室有哪些软件？', '梁元可教授简介', '近期学术报告', '如何加入团队？'],
       view: '查看详情 ↗', sections: '快速跳转', more: '换个关键词试试，或直接前往：',
-      none: '暂未找到精确匹配。'
+      none: '暂未找到精确匹配。', thinking: '正在思考…', aiNote: 'AI 回答 · 依据站内资料'
     };
 
   function esc(s) {
@@ -43,6 +43,8 @@
   }
 
   var D = window.__DATA || window.__ASSISTANT_DATA__ || {};
+  var AI_URL = (window.__LAB_AI_CONFIG__ && window.__LAB_AI_CONFIG__.endpoint) || '';
+  var history = [];
   var items = [];
 
   function buildIndex() {
@@ -237,6 +239,7 @@
     '.la-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}',
     '.la-links a{font-size:12px;color:var(--primary);text-decoration:none;border:1px solid var(--border-color);border-radius:8px;padding:4px 8px}',
     '.la-links a:hover{border-color:var(--primary)}',
+    '.la-note{font-size:11px;color:var(--light-text-color);margin:8px 0 0}',
     '.la-foot{display:flex;gap:6px;padding:10px 12px;border-top:1px solid var(--border-color)}',
     '.la-foot input{flex:1;min-width:0;font:13px/1.4 inherit;padding:8px 10px;border:1px solid var(--border-color);border-radius:8px;background:var(--bg);color:var(--text-color);outline:none}',
     '.la-foot input:focus{border-color:var(--primary)}',
@@ -284,37 +287,41 @@
       ball.setAttribute('aria-expanded', String(open));
       if (open) { scrollEnd(); setTimeout(function () { input.focus(); }, 60); }
     }
-    function answer(q) {
-      q = String(q || '').trim();
-      if (!q) return;
-      var me = document.createElement('div');
-      me.className = 'la-msg la-me';
-      me.textContent = q;
-      body.appendChild(me);
-
+    function linkHref(h) {
+      var u = h.url || (IS_NEWS ? '../index.html' + (h.section || '') : (h.section || '#top'));
+      return (IS_NEWS && u.charAt(0) === '#') ? '../index.html' + u : u;
+    }
+    function appendLinks(box, hits) {
+      if (!hits || !hits.length) return;
+      var links = document.createElement('div');
+      links.className = 'la-links';
+      hits.slice(0, 3).forEach(function (h) {
+        var a = document.createElement('a');
+        a.href = linkHref(h);
+        a.textContent = h.title + ' ↗';
+        links.appendChild(a);
+      });
+      box.appendChild(links);
+    }
+    function renderLocal(q) {
       var hits = search(q);
       var box = document.createElement('div');
       box.className = 'la-msg la-bot';
       if (!hits.length) {
         box.textContent = T.none + ' ' + T.more;
-        var links = document.createElement('div');
-        links.className = 'la-links';
-        [['#research', EN ? 'Research' : '研究方向'], ['#members', EN ? 'Members' : '团队成员'],
-         ['#news', EN ? 'News' : '团队动态'], ['#resources', EN ? 'Software' : '软件下载'],
-         ['#contact', EN ? 'Contact' : '联系我们']].forEach(function (p) {
-          var a = document.createElement('a');
-          a.href = p[0]; a.textContent = p[1]; links.appendChild(a);
-        });
-        box.appendChild(links);
+        appendLinks(box, [
+          { title: EN ? 'Research' : '研究方向', section: '#research' },
+          { title: EN ? 'Members' : '团队成员', section: '#members' },
+          { title: EN ? 'News' : '团队动态', section: '#news' },
+          { title: EN ? 'Software' : '软件下载', section: '#resources' },
+          { title: EN ? 'Contact' : '联系我们', section: '#contact' }
+        ]);
       } else {
         hits.forEach(function (h) {
           var wrap = document.createElement('div');
           wrap.className = 'la-res';
           var a = document.createElement('a');
-          a.href = h.url || (IS_NEWS ? '../index.html' + (h.section || '') : (h.section || '#top'));
-          if (IS_NEWS && a.getAttribute('href').charAt(0) === '#') {
-            a.setAttribute('href', '../index.html' + a.getAttribute('href'));
-          }
+          a.href = linkHref(h);
           a.textContent = h.title + (T.view.indexOf('↗') >= 0 ? ' ↗' : '');
           wrap.appendChild(a);
           if (h.excerpt) {
@@ -327,6 +334,51 @@
       }
       body.appendChild(box);
       scrollEnd();
+      history.push({ role: 'assistant', content: hits.length ? hits[0].title : T.none });
+    }
+    function answer(q) {
+      q = String(q || '').trim();
+      if (!q) return;
+      var me = document.createElement('div');
+      me.className = 'la-msg la-me';
+      me.textContent = q;
+      body.appendChild(me);
+      history.push({ role: 'user', content: q });
+      if (history.length > 8) history = history.slice(-8);
+
+      if (!AI_URL) { renderLocal(q); return; }
+
+      var wait = document.createElement('div');
+      wait.className = 'la-msg la-bot';
+      wait.textContent = T.thinking;
+      body.appendChild(wait);
+      scrollEnd();
+
+      var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 9000);
+      fetch(AI_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ question: q, history: history.slice(-7), lang: EN ? 'en' : 'zh' }),
+        signal: ctrl ? ctrl.signal : undefined
+      }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+        .then(function (j) {
+          clearTimeout(timer);
+          if (!j || typeof j.answer !== 'string' || !j.answer.trim()) throw new Error('empty');
+          wait.textContent = j.answer.trim();
+          appendLinks(wait, search(q));
+          history.push({ role: 'assistant', content: j.answer.trim().slice(0, 300) });
+          var note = document.createElement('p');
+          note.className = 'la-note';
+          note.textContent = T.aiNote;
+          wait.appendChild(note);
+          scrollEnd();
+        })
+        .catch(function () {
+          clearTimeout(timer);
+          if (wait.parentNode) wait.parentNode.removeChild(wait);
+          renderLocal(q);
+        });
     }
 
     ball.addEventListener('click', function () { toggle(); });
