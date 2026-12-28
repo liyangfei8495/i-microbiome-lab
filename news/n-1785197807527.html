@@ -75,6 +75,10 @@
         text-align:center;color:var(--light-text-color);font-size:13px}
   .foot a{color:var(--primary);text-decoration:none}
   @media(max-width:600px){h1{font-size:22px}.wrap{padding:24px 16px 60px}}
+
+  .content .n-img-frame{position:relative;display:block;overflow:hidden;border-radius:14px}
+  .content .n-img-frame img{width:100%;border-radius:14px;display:block;border:1px solid var(--border-color)}
+  .content .news-wm{position:absolute;right:14px;bottom:12px;display:block;width:48px;height:32px;background:url("../images/site/logo-mark.png?v=20261228b") center/contain no-repeat;opacity:.92;filter:drop-shadow(0 1px 2px rgba(0,0,0,.68)) drop-shadow(0 0 5px rgba(255,255,255,.3));pointer-events:none;z-index:2}
 </style>
 </head>
 <body class="lang-zh">
@@ -102,7 +106,7 @@
 <p class="en">Dr. Jodwin graduated from Ghent University in June this year. He focuses on climate-smart agriculture and soil system research, developing a full-chain research paradigm of "amendments – application methods – profile processes – system outputs." His representative work has been published in journals such as Advances in Agronomy (2025), Field Crops Research (2026), and ACS Agricultural Science & Technology (2025).</p>
 <p class="en">Besides the formal talk, Dr. Jodwin will also have group discussions with lab members and a meeting with Dean Huang at the institute.</p>
 <p class="en">We look forward to seeing all of you there!</p>
-<figure class="n-img"><img src="https://liang-lab.cn/images/news/n-1785197807527-1.jpg" alt="" loading="lazy"></figure>
+<figure class="n-img"><span class="n-img-frame"><img src="https://liang-lab.cn/images/news/n-1785197807527-1.jpg" alt="" loading="lazy"><span class="news-wm" aria-hidden="true"></span></span></figure>
     </div>
     <div class="bar">
       <button class="share" id="shareBtn">🔗 <span class="zh">分享给朋友</span><span class="en">Share</span></button>

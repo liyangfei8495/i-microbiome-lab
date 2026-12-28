@@ -228,7 +228,9 @@ section h2{font-size:34px;text-align:center;margin:0 0 14px}
 .news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:24px;margin-top:30px}
 .news-card{padding:0;border:1px solid var(--border-color);border-radius:16px;background:var(--bg);cursor:pointer;overflow:hidden;transition:transform .25s,box-shadow .25s}
 .news-card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(0,0,0,.08)}
+.news-thumb-wrap{position:relative;display:block;overflow:hidden}
 .news-thumb{width:100%;height:160px;object-fit:cover;background:var(--section-bg)}
+.news-wm{position:absolute;right:9px;bottom:8px;display:block;width:30px;height:20px;background:url("images/site/logo-mark.png?v=20261228b") center/contain no-repeat;opacity:.92;filter:drop-shadow(0 1px 2px rgba(0,0,0,.68)) drop-shadow(0 0 4px rgba(255,255,255,.3));pointer-events:none;z-index:2}
 .news-body{padding:20px}
 .news-date{display:inline-block;background:var(--section-bg);border-radius:8px;padding:4px 10px;margin-bottom:10px;color:var(--primary);font-size:13px;font-weight:600}
 .news-date .day{font-size:18px;margin-right:4px}
@@ -1808,7 +1810,7 @@ function renderAll(d){
       var cls="news-card clickable"+(collapsed&&idx>=window.NEWS_VISIBLE?" news-collapsed":"");
       return'<article class="'+cls+'" data-open="news" data-id="'+esc(n.id)+'" data-search-item data-search-text="'+esc((n.titleZh||"")+(n.titleEn||"")+newsSummary(n)+(z(n.date)||""))+'">'+
         '<button class="news-share" data-share="news" data-id="'+esc(n.id)+'" title="分享 / Share" aria-label="分享"><i class="fas fa-share-alt"></i></button>'+
-        img(newsCover(n),"news-thumb")+
+        '<div class="news-thumb-wrap">'+img(newsCover(n),"news-thumb")+'<span class="news-wm" aria-hidden="true"></span></div>'+
         '<div class="news-body"><div class="news-date"><span class="day">'+esc(z(n.day))+'</span><span>'+esc(z(n.month))+'</span></div>'+
         '<h3 style="margin:0 0 8px;">'+both(n.titleZh,n.titleEn)+'</h3>'+
         '<p style="color:var(--light-text-color);margin:0 0 6px;">'+esc(newsSummary(n))+'</p>'+
@@ -4314,7 +4316,7 @@ function news_render_blocks(blocks){
     var b=bs[i]; var t=b.type;
     if(t==="image"){
       var src=b.src||""; var cap=b.caption||"";
-      var fig='<figure class="n-img"><img src="'+news_esc(src)+'" alt="'+news_esc(cap)+'" loading="lazy">';
+      var fig='<figure class="n-img"><span class="n-img-frame"><img src="'+news_esc(src)+'" alt="'+news_esc(cap)+'" loading="lazy"><span class="news-wm" aria-hidden="true"></span></span>';
       if(cap){ fig+='<figcaption><span class="zh">'+news_esc(cap)+'</span><span class="en">'+news_esc(cap)+'</span></figcaption>'; }
       fig+="</figure>"; out.push(fig);
     } else if(t==="video"){
@@ -4472,7 +4474,9 @@ var NEWS_TPL = `<!DOCTYPE html>
   .content .zh:last-child,.content .en:last-child{margin-bottom:0}
   .content h2{font-size:19px;margin:28px 0 12px;color:var(--text-color)}
   .content .n-img{margin:20px 0}
-  .content .n-img img{width:100%;border-radius:14px;display:block;border:1px solid var(--border-color)}
+  .content .n-img-frame{position:relative;display:block;overflow:hidden;border-radius:14px}
+  .content .n-img-frame img{width:100%;border-radius:14px;display:block;border:1px solid var(--border-color)}
+  .content .news-wm{position:absolute;right:14px;bottom:12px;display:block;width:48px;height:32px;background:url("../images/site/logo-mark.png?v=20261228b") center/contain no-repeat;opacity:.92;filter:drop-shadow(0 1px 2px rgba(0,0,0,.68)) drop-shadow(0 0 5px rgba(255,255,255,.3));pointer-events:none;z-index:2}
   .content .n-img figcaption{font-size:13px;color:var(--light-text-color);text-align:center;margin-top:8px}
   .content .n-video{margin:26px 0;padding:16px 16px 14px;border:1px solid var(--border-color);border-radius:16px;background:color-mix(in srgb,var(--hover-color) 55%,transparent)}
   .content .n-video .n-video-head{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;margin:0 0 12px;color:var(--text-color)}
