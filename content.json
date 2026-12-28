@@ -711,11 +711,15 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1785235393287-3.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1785235393287-3.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1785235393287-3.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1785235393287-4.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1785235393287-4.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1785235393287-4.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -724,11 +728,15 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1785235393287-6.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1785235393287-6.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1785235393287-6.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1785235393287-7.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1785235393287-7.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1785235393287-7.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -742,19 +750,27 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1785235393287-10.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1785235393287-10.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1785235393287-10.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1785235393287-11.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1785235393287-11.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1785235393287-11.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1785235393287-12.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1785235393287-12.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1785235393287-12.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1785235393287-13.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1785235393287-13.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1785235393287-13.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -763,7 +779,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1785235393287-15.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1785235393287-15.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1785235393287-15.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -787,7 +805,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/news-grant-1.jpg"
+          "src": "https://liang-lab.cn/images/news/news-grant-1.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/news-grant-1.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -810,7 +830,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1785197807527-1.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1785197807527-1.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1785197807527-1.jpg",
+          "watermarked": true
         }
       ]
     },
@@ -828,7 +850,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1785473802989-1.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1785473802989-1.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1785473802989-1.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -851,7 +875,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1785760692443-1.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1785760692443-1.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1785760692443-1.jpg",
+          "watermarked": true
         }
       ]
     },
@@ -869,7 +895,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1787183790899-1.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1787183790899-1.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1787183790899-1.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -878,7 +906,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1787183790899-3.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1787183790899-3.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1787183790899-3.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -887,7 +917,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1787183790899-5.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1787183790899-5.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1787183790899-5.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -915,7 +947,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1787217027596-1.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1787217027596-1.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1787217027596-1.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -929,19 +963,27 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1787217027596-4.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1787217027596-4.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1787217027596-4.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1787217027596-5.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1787217027596-5.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1787217027596-5.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1787217027596-6.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1787217027596-6.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1787217027596-6.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1787217027596-7.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1787217027596-7.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1787217027596-7.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -950,11 +992,15 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1787217027596-9.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1787217027596-9.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1787217027596-9.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1787217027596-10.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1787217027596-10.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1787217027596-10.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -987,7 +1033,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1787252593672-2.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1787252593672-2.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1787252593672-2.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -996,7 +1044,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1787252593672-4.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1787252593672-4.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1787252593672-4.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1005,11 +1055,15 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1787252593672-6.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1787252593672-6.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1787252593672-6.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1787252593672-7.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1787252593672-7.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1787252593672-7.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1018,11 +1072,15 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1787252593672-9.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1787252593672-9.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1787252593672-9.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1787252593672-10.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1787252593672-10.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1787252593672-10.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1031,11 +1089,15 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1787252593672-12.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1787252593672-12.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1787252593672-12.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1787252593672-13.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1787252593672-13.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1787252593672-13.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1068,7 +1130,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1787716021244-2.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1787716021244-2.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1787716021244-2.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1077,7 +1141,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1787716021244-5.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1787716021244-5.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1787716021244-5.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1115,11 +1181,15 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1788242856545-3.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1788242856545-3.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1788242856545-3.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1788242856545-4.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1788242856545-4.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1788242856545-4.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1147,7 +1217,9 @@
       "blocks": [
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1788244705558-0.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1788244705558-0.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1788244705558-0.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1175,7 +1247,9 @@
       "blocks": [
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1788245532029-0.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1788245532029-0.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1788245532029-0.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1208,7 +1282,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1789709657690-1.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1789709657690-1.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1789709657690-1.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1217,7 +1293,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1789709657690-3.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1789709657690-3.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1789709657690-3.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1260,7 +1338,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1789711379141-3.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1789711379141-3.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1789711379141-3.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1269,11 +1349,15 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1789711379141-5.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1789711379141-5.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1789711379141-5.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1789711379141-6.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1789711379141-6.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1789711379141-6.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1282,7 +1366,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1789711379141-8.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1789711379141-8.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1789711379141-8.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1300,7 +1386,9 @@
       "blocks": [
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1789741745834-0.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1789741745834-0.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1789741745834-0.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1309,7 +1397,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1789741745834-2.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1789741745834-2.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1789741745834-2.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1318,11 +1408,15 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1789741745834-4.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1789741745834-4.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1789741745834-4.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1789741745834-5.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1789741745834-5.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1789741745834-5.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1331,7 +1425,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1789741745834-7.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1789741745834-7.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1789741745834-7.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1340,7 +1436,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1789741745834-9.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1789741745834-9.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1789741745834-9.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1363,7 +1461,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1790128406148-1.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1790128406148-1.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1790128406148-1.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1372,7 +1472,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1790128406148-3.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1790128406148-3.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1790128406148-3.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1381,11 +1483,15 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1790128406148-5.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1790128406148-5.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1790128406148-5.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1790128406148-6.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1790128406148-6.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1790128406148-6.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1418,7 +1524,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1790592385576-1.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1790592385576-1.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1790592385576-1.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1462,7 +1570,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1790592385576-10.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1790592385576-10.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1790592385576-10.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1486,7 +1596,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1790592385576-15.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1790592385576-15.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1790592385576-15.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1530,7 +1642,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1790592385576-24.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1790592385576-24.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1790592385576-24.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1628,7 +1742,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1791461442042-3.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1791461442042-3.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1791461442042-3.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1656,7 +1772,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1793797144855-1.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1793797144855-1.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1793797144855-1.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1665,7 +1783,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1793797144855-3.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1793797144855-3.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1793797144855-3.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1688,19 +1808,27 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1795592650390-1.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1795592650390-1.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1795592650390-1.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1795592650390-2.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1795592650390-2.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1795592650390-2.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1795592650390-3.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1795592650390-3.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1795592650390-3.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1795592650390-4.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1795592650390-4.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1795592650390-4.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1709,11 +1837,15 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1795592650390-6.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1795592650390-6.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1795592650390-6.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1795592650390-7.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1795592650390-7.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1795592650390-7.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1741,7 +1873,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1796296971463-1.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1796296971463-1.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1796296971463-1.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1750,7 +1884,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1796296971463-3.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1796296971463-3.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1796296971463-3.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1759,7 +1895,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1796296971463-5.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1796296971463-5.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1796296971463-5.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1768,7 +1906,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1796296971463-7.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1796296971463-7.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1796296971463-7.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1791,7 +1931,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1797326846613-1.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1797326846613-1.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1797326846613-1.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1800,7 +1942,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1797326846613-3.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1797326846613-3.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1797326846613-3.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1809,7 +1953,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1797326846613-5.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1797326846613-5.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1797326846613-5.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1818,7 +1964,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/n-1797326846613-7.jpg"
+          "src": "https://liang-lab.cn/images/news/n-1797326846613-7.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/n-1797326846613-7.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1841,11 +1989,15 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/penghaoran-20261221-1.jpg?v=20261225"
+          "src": "https://liang-lab.cn/images/news/penghaoran-20261221-1.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/penghaoran-20261221-1.jpg",
+          "watermarked": true
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/penghaoran-20261221-2.jpg?v=20261225"
+          "src": "https://liang-lab.cn/images/news/penghaoran-20261221-2.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/penghaoran-20261221-2.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1854,7 +2006,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/penghaoran-20261221-3.jpg?v=20261225"
+          "src": "https://liang-lab.cn/images/news/penghaoran-20261221-3.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/penghaoran-20261221-3.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
@@ -1863,7 +2017,9 @@
         },
         {
           "type": "image",
-          "src": "https://liang-lab.cn/images/news/penghaoran-20261221-4.jpg?v=20261225"
+          "src": "https://liang-lab.cn/images/news/penghaoran-20261221-4.jpg?v=20261228d",
+          "original": "https://liang-lab.cn/images/news/originals/penghaoran-20261221-4.jpg",
+          "watermarked": true
         },
         {
           "type": "text",
