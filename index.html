@@ -34,6 +34,9 @@
 nav{position:fixed;top:0;left:0;right:0;background:rgba(255,255,255,.85);backdrop-filter:blur(20px);border-bottom:1px solid var(--border-color);z-index:100;transition:transform .3s}
 .nav-container{max-width:1200px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;justify-content:space-between}
 .nav-container h1{font-size:18px;margin:0;color:var(--text-color);font-weight:600}
+.nav-brand{display:inline-flex;align-items:center;text-decoration:none}
+.nav-brand img{display:block;height:30px;width:auto}
+.brand-name{margin-left:9px;font-size:17px;font-weight:600;letter-spacing:-.01em;color:var(--text-color);white-space:nowrap}
 .nav-right{display:flex;align-items:center;gap:14px}
 .lang-toggle-btn{background:transparent;border:1px solid var(--border-color);border-radius:999px;padding:6px 14px;font-size:13px;cursor:pointer;color:var(--text-color);font-family:inherit}
 .menu-toggle{display:none;flex-direction:column;gap:4px;background:transparent;border:none;cursor:pointer;padding:8px}
@@ -389,6 +392,8 @@ section h2{font-size:34px;text-align:center;margin:0 0 14px}
 
 /* footer */
 footer{padding:30px 24px;border-top:1px solid var(--border-color);background:var(--section-bg);color:var(--light-text-color);text-align:center}
+.footer-brand{margin:0 0 12px}
+.footer-brand img{display:block;height:26px;width:auto;margin:0 auto}
 footer p{margin:4px 0}
 
 @media(max-width:600px){.hero-title{font-size:36px}.hero-subtitle{font-size:16px}.intro-container{grid-template-columns:1fr;gap:30px}.contact-container{grid-template-columns:1fr}.pi-card{flex-direction:column;text-align:center}.pi-card h2,.pi-card h3,.pi-card p{text-align:center !important}}
@@ -396,6 +401,7 @@ footer p{margin:4px 0}
 /* ===== 暗色主题 ===== */
 [data-theme="dark"]{--primary:#4da3ff;--primary-hover:#79b8ff;--bg:#0d1117;--section-bg:#161b22;--border-color:#30363d;--text-color:#e6edf3;--light-text-color:#8b949e;--hover-color:#21262d;--focus-outline-color:rgba(77,163,255,.6);--map-label:#e6edf3;--map-label-halo:rgba(5,13,20,.85);--map-chip:rgba(13,17,23,.72);--map-chip-border:rgba(55,224,200,.35);--map-home:#ffd166;--map-chip-home:rgba(40,32,10,.85);--map-bg:#161b22;--map-land:#252c36;--map-land-stroke:#333c49;--map-graticule:rgba(120,140,170,.07);--map-hl:#4da3ff;--map-hl-stroke:#79b8ff;--map-hl-hover:#79b8ff;--map-hl-hover-stroke:#a6d0ff;--map-cn:#4da3ff;--map-cn-stroke:#79b8ff;--map-cn-hover:#79b8ff;--map-cn-hover-stroke:#a6d0ff;--map-cn-a:rgba(77,163,255,.2);--map-cn-b:rgba(77,163,255,.34);--map-point:#4da3ff;}
 [data-theme="dark"] nav{background:rgba(13,17,23,.82);}
+[data-theme="dark"] .nav-brand img,[data-theme="dark"] .footer-brand img{filter:brightness(1.32) contrast(1.05) saturate(1.05)}
 [data-theme="dark"] .hero::before{z-index:1;background:linear-gradient(135deg,rgba(0,0,0,.72),rgba(10,30,60,.55));}
 [data-theme="dark"] .modal-backdrop{background:rgba(0,0,0,.7);}
 [data-theme="dark"] .modal-dialog{background:#161b22;color:var(--text-color);}
@@ -810,7 +816,7 @@ function applyFirstIndent(area){
 
 <nav id="main-nav"><div class="nav-container">
   <div class="scroll-progress" id="scroll-progress"></div>
-  <h1 id="nav-title">i-Microbiome Lab</h1>
+  <h1 class="nav-brand"><a href="#top" aria-label="i-Microbiome Lab"><img id="nav-logo" src="images/site/logo-mark.png?v=20261228b" alt="i-Microbiome Lab"><span class="brand-name">i-Microbiome Lab</span></a></h1>
   <div class="nav-right">
     <button id="lang-toggle" class="lang-toggle-btn" type="button">EN</button>
     <button id="theme-toggle" class="lang-toggle-btn" type="button" title="切换主题" aria-label="切换明暗主题"><i class="fas fa-moon"></i></button>
@@ -870,6 +876,7 @@ function applyFirstIndent(area){
 </main>
 
 <footer role="contentinfo"><div>
+  <div class="footer-brand"><img src="images/site/logo-mark.png?v=20261228b" alt="i-Microbiome Lab"></div>
   <p>&copy; <span id="current-year">2026</span> <span id="footer-lab-name">i-Microbiome Lab</span>. <span class="zh">保留所有权利。</span><span class="en">All rights reserved.</span></p>
   <p><span class="zh">智能微生态与生物制造实验室。</span><span class="en">Intelligent Microecology and Bio-Manufacturing Laboratory.</span></p>
   <p><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline dotted;opacity:.75">蜀ICP备2026023907号-2</a></p>
@@ -1622,7 +1629,7 @@ function renderTeaching(d){
 function renderAll(d){
   window.renderAll=renderAll;
   // lab name 同步到 nav + footer
-  document.getElementById("nav-title").textContent=z(d.lab.name);
+  var nl=document.getElementById("nav-logo");if(nl)nl.alt=z(d.lab.name);
   document.getElementById("footer-lab-name").textContent=z(d.lab.name);
   document.title=d.lab.name+" · "+(window.__lang==="en"?z(d.lab.taglineEn):z(d.lab.taglineZh));
 
@@ -2233,7 +2240,7 @@ function applyLang(l){
   document.documentElement.lang=(l==="zh")?"zh-CN":"en";
   if(DATA){
     document.title=window.__DATA.lab.name+" · "+(l==="en"?window.__DATA.lab.taglineEn:window.__DATA.lab.taglineZh);
-    document.getElementById("nav-title").textContent=window.__DATA.lab.name;
+    var nl=document.getElementById("nav-logo");if(nl)nl.alt=window.__DATA.lab.name;
     document.getElementById("footer-lab-name").textContent=window.__DATA.lab.name;
   }
 }
