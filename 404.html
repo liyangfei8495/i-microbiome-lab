@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>页面未找到 404 | 智能微生态与生物制造实验室</title>
+<link rel="icon" href="/images/site/favicon.ico?v=20261228f" sizes="16x16 32x32 48x48">
+<link rel="preload" as="font" type="font/woff2" href="/images/fonts/lab-serif-400.woff2?v=20261229" crossorigin>
+<style>
+@font-face{font-family:"Lab Serif SC";src:url("/images/fonts/lab-serif-400.woff2?v=20261229") format("woff2");font-weight:400;font-display:swap}
+:root{--primary:#0066cc;--bg:#fff;--border-color:#e5e5ea;--text-color:#1d1d1f;--muted:#6e6e73}
+[data-theme="dark"]{--primary:#4da3ff;--bg:#0d1117;--border-color:#30363d;--text-color:#e6edf3;--muted:#8b949e}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--bg);color:var(--text-color);font-family:"Lab Serif SC","Songti SC","STSong","SimSun","Times New Roman",Times,serif;text-align:center;padding:24px}
+.box{max-width:560px}
+.logo{height:44px;width:auto;margin-bottom:28px}
+.code{font-size:76px;line-height:1;font-weight:400;color:var(--primary);font-family:"Times New Roman",Times,serif;margin:0 0 12px}
+h1{font-size:26px;margin:0 0 12px;font-weight:600}
+p{color:var(--muted);font-size:15px;line-height:1.8;margin:0 0 28px}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 22px;border-radius:999px;text-decoration:none;font-size:14px;background:var(--primary);color:#fff;border:1px solid var(--primary)}
+.btn.secondary{background:transparent;color:var(--primary)}
+</style>
+</head>
+<body>
+<div class="box">
+  <img class="logo" src="/images/site/logo.png?v=20261228c" alt="i-Microbiome Lab">
+  <p class="code">404</p>
+  <h1>页面未找到 / Page Not Found</h1>
+  <p>您访问的页面可能已移动或不存在。可返回首页，或按 <strong>Ctrl+K</strong> 使用站内检索。<br>
+  The page you requested may have moved or no longer exists. Return home or press <strong>Ctrl+K</strong> to search.</p>
+  <div class="actions"><a class="btn" href="/">返回首页 / Home</a><a class="btn secondary" href="/#news">查看动态 / News</a></div>
+</div>
+<script>(function(){try{if(localStorage.getItem("lab-theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}})();</script>
+</body>
+</html>
