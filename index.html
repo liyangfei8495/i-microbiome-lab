@@ -31,7 +31,7 @@
 <style>@font-face{font-family:"Lab Serif SC";src:url("/images/fonts/lab-serif-400.woff2?v=20261229") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+2014,U+2018-201D,U+2026,U+00B7,U+3000-303F,U+3400-4DBF,U+4E00-9FFF,U+F900-FAFF,U+FF00-FFEF}@font-face{font-family:"Lab Serif SC";src:url("/images/fonts/lab-serif-600.woff2?v=20261229") format("woff2");font-weight:600 700;font-style:normal;font-display:swap;unicode-range:U+2014,U+2018-201D,U+2026,U+00B7,U+3000-303F,U+3400-4DBF,U+4E00-9FFF,U+F900-FAFF,U+FF00-FFEF}
 
 :root{--primary:#0066cc;--primary-hover:#0052a3;--bg:#fff;--section-bg:#f5f5f7;--border-color:#e5e5ea;--text-color:#1d1d1f;--light-text-color:#6e6e73;--hover-color:#f0f4f8;--focus-outline-color:rgba(0,102,204,.6);--map-label:#e6edf3;--map-label-halo:rgba(5,13,20,.85);--map-chip:rgba(13,17,23,.66);--map-chip-border:rgba(55,224,200,.30);--map-home:#ffd166;--map-chip-home:rgba(40,32,10,.8);--map-bg:#f5f5f7;--map-land:#e3e5ea;--map-land-stroke:#d2d5dc;--map-graticule:rgba(120,130,150,.08);--map-hl:#0066cc;--map-hl-stroke:#0052a3;--map-hl-hover:#0052a3;--map-hl-hover-stroke:#00407f;--map-cn:#0066cc;--map-cn-stroke:#0052a3;--map-cn-hover:#0052a3;--map-cn-hover-stroke:#00407f;--map-cn-a:rgba(0,102,204,.18);--map-cn-b:rgba(0,102,204,.32);--map-point:#0066cc;}
-*{box-sizing:border-box}body{font-family:"Lab Serif SC","Songti SC","STSong","SimSun","Noto Serif SC","Source Han Serif SC","Times New Roman",Times,serif;color:var(--text-color);background:var(--bg);margin:0;line-height:1.6;-webkit-font-smoothing:antialiased;}
+*{box-sizing:border-box}body{font-family:"Times New Roman",Times,"Lab Serif SC","Songti SC","STSong","SimSun","Noto Serif SC","Source Han Serif SC",serif;color:var(--text-color);background:var(--bg);margin:0;line-height:1.6;-webkit-font-smoothing:antialiased;}
 .skip-link{position:absolute;top:-40px;left:0;background:var(--primary);color:#fff;padding:8px;z-index:1000;transition:.2s}.skip-link:focus{top:0}
 nav{position:fixed;top:0;left:0;right:0;background:rgba(255,255,255,.85);backdrop-filter:blur(20px);border-bottom:1px solid var(--border-color);z-index:100;transition:transform .3s}
 .nav-container{max-width:1200px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;justify-content:space-between}
@@ -452,8 +452,8 @@ footer p{margin:4px 0}
 @font-face{font-family:"Fraunces";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/fraunces-latin-700-normal.woff2") format("woff2");}
 :root{
   --font-sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
-  --font-cjk-serif:"Songti SC","STSong","SimSun","Noto Serif SC","Source Han Serif SC",serif;
-  --font-display:"Fraunces","Noto Serif SC","Songti SC",serif;
+  --font-cjk-serif:"Times New Roman",Times,"Lab Serif SC","Songti SC","STSong","SimSun","Noto Serif SC","Source Han Serif SC",serif;
+  --font-display:"Times New Roman",Times,"Lab Serif SC","Noto Serif SC","Songti SC",serif;
 }
 body{font-family:var(--font-cjk-serif);text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;font-feature-settings:"kern" 1;}
 /* 宋体衬线：section 标题与全站正文统一 */
@@ -574,7 +574,7 @@ section.reveal.visible .pi-card,.pillar-card,.member-card,.publication-item,.new
   .partner-cards{display:none;}
   .partner-stats{display:flex;justify-content:center;gap:48px;margin-top:28px;flex-wrap:wrap;}
   .partner-stat{text-align:center;padding:18px 32px;border-radius:16px;background:var(--bg);border:1px solid var(--border-color);min-width:140px;}
-  .partner-stat-num{font-size:42px;font-weight:700;line-height:1;color:var(--primary);font-family:'Fraunces',serif;}
+  .partner-stat-num{font-size:42px;font-weight:700;line-height:1;color:var(--primary);font-family:"Times New Roman",Times,serif;}
   .partner-stat-label{margin-top:8px;font-size:14px;color:var(--light-text-color);}
   .partner-card{display:flex;gap:14px;padding:18px;border:1px solid var(--border-color);border-radius:16px;background:var(--bg);cursor:pointer;transition:transform .25s,box-shadow .25s,border-color .25s;}
   .partner-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.20);border-color:var(--accent);}
@@ -837,6 +837,30 @@ function applyFirstIndent(area){
   area.dispatchEvent(new Event("input"));
 }
 </script>
+
+<style id="member-float-css">
+/* 团队成员：名字悬浮在照片底部，页面背景沿用站点；PI 无框与白底融合 */
+#members-root .f-card{position:relative;display:block;overflow:hidden;border-radius:14px;aspect-ratio:3/4;background:var(--section-bg);cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.05);transition:transform .35s cubic-bezier(.16,1,.3,1),box-shadow .35s}
+#members-root .f-card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(0,0,0,.13)}
+#members-root .f-img{width:100%;height:100%;object-fit:cover;object-position:center 18%;display:block;transition:transform .6s cubic-bezier(.16,1,.3,1)}
+#members-root .f-card:hover .f-img{transform:scale(1.035)}
+#members-root .f-veil{position:absolute;left:0;right:0;bottom:0;height:50%;pointer-events:none;background:linear-gradient(to top,rgba(8,20,38,.88) 0%,rgba(8,20,38,.60) 26%,rgba(8,20,38,.16) 60%,transparent 100%)}
+#members-root .f-cap{position:absolute;left:0;right:0;bottom:0;padding:16px 16px 15px;color:#fff;text-align:left;pointer-events:none}
+#members-root .f-name{font-size:18px;font-weight:500;line-height:1.3;letter-spacing:.02em;text-shadow:0 1px 4px rgba(0,0,0,.35)}
+#members-root .f-name .en{font-family:"Times New Roman",Times,serif;font-size:18px;color:#fff;margin-left:0}
+#members-root .f-role{font-size:12px;color:#8ec5ff;margin-top:5px;line-height:1.35;font-weight:500}
+#members-root .f-role .en{font-family:"Times New Roman",Times,serif;font-size:12px}
+#members-root .f-row{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:16px;max-width:calc(var(--n) * 200px + (var(--n) - 1) * 16px);margin:0 auto}
+#members-root .f-pi{display:flex;align-items:center;gap:42px;padding:6px 0 0;border:none;background:none;border-radius:0;box-shadow:none;cursor:pointer}
+#members-root .f-pi-card{width:186px;flex:none;aspect-ratio:3/4;border-radius:10px}
+#members-root .f-pi-txt{flex:1;min-width:0}
+#members-root .f-kicker{font-family:"Times New Roman",Times,serif;font-size:12px;letter-spacing:.22em;color:var(--primary);margin:0 0 18px;font-weight:600}
+#members-root .f-pi-line{width:56px;height:2px;background:linear-gradient(90deg,var(--primary),#4fc3d9);margin:0 0 20px}
+#members-root .f-pi-bio{font-size:15px;color:var(--light-text-color);margin:0;line-height:2;max-width:720px}
+#members-root .section-eyebrow .en{color:var(--light-text-color);font-weight:400;font-family:"Times New Roman",Times,serif;font-size:12px;margin-left:6px}
+#members-root .section-eyebrow .zh{color:var(--primary)}
+@media(max-width:900px){#members-root .f-row{grid-template-columns:repeat(2,minmax(0,1fr));max-width:100%}#members-root .f-pi{flex-direction:column;align-items:flex-start;gap:24px}#members-root .f-pi-card{width:160px}#members-root .f-pi-bio{font-size:14px}}
+</style>
 </head>
 <body class="lang-zh">
 <a href="#top" class="skip-link">Skip to main content</a>
@@ -1808,25 +1832,32 @@ function renderAll(d){
 
   // members
   var root=document.getElementById("members-root");
+  function fCard(m,extra){
+    var ph=m.photo?img(m.photo,"f-img",false):'<div class="f-img" style="display:flex;align-items:center;justify-content:center;font-size:32px;color:var(--light-text-color)">'+esc((m.nameZh||"?").charAt(0))+'</div>';
+    var st=(m.nameZh||"")+(m.nameEn||"")+(m.roleZh||"")+(m.roleEn||"");
+    return '<article class="f-card clickable '+(extra||'')+'" data-open="member" data-id="'+esc(m.id)+'" data-search-item data-search-text="'+esc(st)+'">'+
+      ph+'<div class="f-veil"></div><div class="f-cap"><div class="f-name">'+zh(m.nameZh||"")+en(m.nameEn||"")+'</div>'+
+      '<div class="f-role">'+zh(m.roleZh||"")+en(m.roleEn||"")+'</div></div></article>';
+  }
   var h="",pi=find(d.members,"member-liang");
   if(pi){
-    h+='<p class="section-eyebrow" style="margin-top:60px;">'+both("实验室负责人","Principal Investigator")+'</p>'+
-      '<article class="pi-card clickable" data-open="member" data-id="'+esc(pi.id)+'">'+
-      img(pi.photo,"pi-photo")+
-      '<div><h2>'+esc(pi.nameZh)+' '+en(pi.nameEn)+'</h2><h3>'+both(pi.roleZh,pi.roleEn)+'</h3></div></article>';
+    var bioZh=(z(pi.bioZh)||"").split(/\n\n/)[0].replace(/^梁元可，/,"");
+    var bioEn=(z(pi.bioEn)||"").split(/\n\n/)[0];
+    h+='<article class="f-pi clickable" data-open="member" data-id="'+esc(pi.id)+'" data-search-item data-search-text="'+esc((pi.nameZh||"")+(pi.nameEn||"")+(pi.roleZh||"")+(pi.roleEn||""))+'">'+
+      fCard(pi,"f-pi-card")+'<div class="f-pi-txt">'+
+      '<div class="f-kicker">'+both("实验室负责人","Principal Investigator")+'</div>'+
+      '<div class="f-pi-line"></div>'+
+      (bioZh||bioEn?'<p class="f-pi-bio">'+zh(bioZh)+en(bioEn)+'</p>':'')+
+      '</div></article>';
   }
   var groups=[{k:"faculty",tz:"团队老师",te:"Faculty"},{k:"postdoc",tz:"博士后",te:"Postdoctoral Fellows"},{k:"manager",tz:"实验室管理",te:"Lab Manager"},{k:"phd",tz:"博士研究生",te:"PhD Students"},{k:"master",tz:"硕士研究生",te:"Master Students"}];
   groups.forEach(function(g){
     var list=d.members.filter(function(m){return m.group===g.k;});
     if(!list.length)return;
-    h+='<p class="section-eyebrow" style="margin-top:60px;">'+both(g.tz,g.te)+'</p><div class="members-grid">'+list.map(function(m){
-      var pho=m.photo?img(m.photo,"member-photo"):'<div class="m-avatar" style="background-color:hsl('+((m.nameZh.charCodeAt(0)*37)%360)+',52%,50%)">'+esc((m.nameZh||"?").charAt(0))+'</div>';
-      return'<article class="member-card clickable" data-open="member" data-id="'+esc(m.id)+'">'+
-        pho+'<h3 style="margin:0 0 4px;">'+esc(m.nameZh)+' '+en(m.nameEn)+'</h3>'+
-        '<div class="member-role">'+both(m.roleZh,m.roleEn)+'</div></article>';}).join("")+'</div>';
+    h+='<p class="section-eyebrow" style="margin-top:52px;">'+both(g.tz,g.te)+'</p>'+
+      '<div class="f-row" style="--n:'+list.length+'">'+list.map(function(m){return fCard(m);}).join("")+'</div>';
   });
   root.innerHTML=h;
-
   // publications
   document.getElementById("publications").innerHTML=
     '<h2>'+both("论文成果","Publications")+'</h2>'+
@@ -5445,7 +5476,7 @@ window.getByPath=getByPath; window.setByPath=setByPath;
   }
   function initSearches(){
     var D=window.__DATA||{};
-    buildSearch("members","#members-root",".member-card, .pi-card",{ph:"搜索成员姓名 / 职位…",empty:"没有匹配的成员"});
+    buildSearch("members","#members-root",".f-card",{ph:"搜索成员姓名 / 职位…",empty:"没有匹配的成员"});
 
     // 论文：年份 + 方向（方向取自 direction / researchArea / projectIds 映射，无数据则不显示空下拉）
     var pubs=D.publications||[];
