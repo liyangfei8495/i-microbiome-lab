@@ -52,9 +52,11 @@
 
   var D = window.__DATA || window.__ASSISTANT_DATA__ || {};
   var AI_URL = (window.__LAB_AI_CONFIG__ && window.__LAB_AI_CONFIG__.endpoint) || '';
-  var WEBLLM_CDN = 'https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.86/+esm';
+  var WEBLLM_URL = PREFIX + 'js/webllm/index.js?v=20261229c';
+  var MODEL_BASE = 'https://modelscope.cn/models/mlc-ai/';
   var MODEL_F16 = 'Qwen2.5-0.5B-Instruct-q4f16_1-MLC';
   var MODEL_F32 = 'Qwen2.5-0.5B-Instruct-q4f32_1-MLC';
+  var WASM_BASE = 'https://liang-lab.cn/js/webllm/';
   var history = [];
   var items = [];
 
@@ -336,9 +338,22 @@
       try {
         var adapter = await navigator.gpu.requestAdapter();
         if (!adapter) throw new Error('no gpu adapter');
-        var modelId = adapter.features.has('shader-f16') ? MODEL_F16 : MODEL_F32;
-        var mod = await import(WEBLLM_CDN);
+        var hasF16 = adapter.features.has('shader-f16');
+        var modelId = hasF16 ? MODEL_F16 : MODEL_F32;
+        var libName = hasF16
+          ? 'Qwen2-0.5B-Instruct-q4f16_1_cs1k-webgpu.wasm'
+          : 'Qwen2-0.5B-Instruct-q4f32_1_cs1k-webgpu.wasm';
+        var appConfig = { model_list: [{
+          model: MODEL_BASE + modelId + '/resolve/master/',
+          model_id: modelId,
+          model_lib: WASM_BASE + libName + '?v=20261229c',
+          vram_required_MB: 944.62,
+          low_resource_required: true,
+          overrides: { context_window_size: 4096 }
+        }] };
+        var mod = await import(WEBLLM_URL);
         var engine = await mod.CreateMLCEngine(modelId, {
+          appConfig: appConfig,
           initProgressCallback: function (p) {
             var pct = p && typeof p.progress === 'number' ? Math.round(p.progress * 100) : 0;
             setStatus(T.aiLoad + ' ' + pct + '%');
