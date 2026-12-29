@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>i-Microbiome Lab</title>
+<title>智能微生态与生物制造实验室（i-Microbiome Lab）｜西南科技大学</title>
 <meta name="description" content="智能微生态与生物制造实验室（i-Microbiome Lab）——聚焦植物-微生物互作、植物再生与损伤响应、AI+多组学驱动的生物制造。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="i-Microbiome Lab · 智能微生态与生物制造实验室">
@@ -808,14 +808,14 @@ function applyFirstIndent(area){
 <a href="#top" class="skip-link">Skip to main content</a>
 <noscript>
   <div style="max-width:900px;margin:0 auto;padding:24px;line-height:1.8;font-family:system-ui,sans-serif">
-    <h1>智能微生态与生物制造实验室（i-Microbiome Lab）</h1>
+    <p style="font-size:24px;font-weight:700;margin:0 0 12px">智能微生态与生物制造实验室（i-Microbiome Lab）</p>
     <p>i-Microbiome Lab 由国家级青年人才项目入选者梁元可教授领衔，依托西南科技大学生命科学与农林学院，聚焦植物-微生物互作、植物再生与损伤响应、AI+多组学驱动的生物制造等前沿方向。我们整合分子生物学、CRISPR 基因编辑、多组学数据分析与合成生物学，系统挖掘根际微生物与植物内生菌资源，构建微生物-作物协同增效与功能产物生物制造的新路径，为作物抗逆育种、高蛋白玉米生物强化与壳聚糖等生物基材料研发提供理论与技术支撑。</p>
   </div>
 </noscript>
 
 <nav id="main-nav"><div class="nav-container">
   <div class="scroll-progress" id="scroll-progress"></div>
-  <h1 class="nav-brand"><a href="#top" aria-label="i-Microbiome Lab"><img id="nav-logo" src="images/site/logo.png?v=20261228c" alt="i-Microbiome Lab"></a></h1>
+  <div class="nav-brand"><a href="#top" aria-label="i-Microbiome Lab"><img id="nav-logo" src="images/site/logo.png?v=20261228c" alt="i-Microbiome Lab"></a></div>
   <div class="nav-right">
     <button id="lang-toggle" class="lang-toggle-btn" type="button">EN</button>
     <button id="theme-toggle" class="lang-toggle-btn" type="button" title="切换主题" aria-label="切换明暗主题"><i class="fas fa-moon"></i></button>
@@ -1145,7 +1145,7 @@ function openDetail(type,id){
       '<div class="abs-part abs-en"><p>'+esc(z(p.abstractEn)||z(p.abstractZh))+'</p></div>'+
       (_absZh?'<div class="abs-part abs-zh" style="display:none"><p>'+esc(_absZh)+'</p></div>':'')+
       '</div></div>';
-    if(_doid)html+='<div class="modal-block"><a href="'+esc(_dohref)+'" target="_blank" class="btn">'+both("查看原文","View paper")+' <i class="fas fa-external-link-alt"></i></a></div>';
+    if(_doid)html+='<div class="modal-block"><a href="'+esc(_dohref)+'" target="_blank" rel="noopener" class="btn">'+both("查看原文","View paper")+' <i class="fas fa-external-link-alt"></i></a></div>';
     var _co=(p.coauthors||[]).filter(function(c){return c&&(c.nameZh||c.nameEn);});
     if(_co.length){
       html+='<div class="modal-block"><h3>'+both("合作者","Co-authors")+'</h3><ul class="coauthor-list">'+
@@ -1630,7 +1630,7 @@ function renderAll(d){
   // lab name 同步到 nav + footer
   var nl=document.getElementById("nav-logo");if(nl)nl.alt=z(d.lab.name);
   document.getElementById("footer-lab-name").textContent=z(d.lab.name);
-  document.title=d.lab.name+" · "+(window.__lang==="en"?z(d.lab.taglineEn):z(d.lab.taglineZh));
+  document.title=(window.__lang==="en"?z(d.lab.taglineEn)+" ("+z(d.lab.name)+") | Southwest University of Science and Technology":z(d.lab.taglineZh)+"（"+z(d.lab.name)+"）｜西南科技大学");
 
   // hero
   var hero=document.getElementById("hero");
@@ -2238,7 +2238,7 @@ function applyLang(l){
   try{localStorage.setItem(LK,l);}catch(e){}
   document.documentElement.lang=(l==="zh")?"zh-CN":"en";
   if(DATA){
-    document.title=window.__DATA.lab.name+" · "+(l==="en"?window.__DATA.lab.taglineEn:window.__DATA.lab.taglineZh);
+    document.title=(l==="en"?window.__DATA.lab.taglineEn+" ("+window.__DATA.lab.name+") | Southwest University of Science and Technology":window.__DATA.lab.taglineZh+"（"+window.__DATA.lab.name+"）｜西南科技大学");
     var nl=document.getElementById("nav-logo");if(nl)nl.alt=window.__DATA.lab.name;
     document.getElementById("footer-lab-name").textContent=window.__DATA.lab.name;
   }
@@ -3223,7 +3223,7 @@ function subBox(title,fieldsHtml){
 // 单一图片上传控件：本地选图→上传图库→回填 URL，并可手填 URL
 function imgField(path,label,val,folder){
   val=val||"";
-  var thumb=val?'<div class="img-thumb"><img src="'+escAttr(val)+'"></div>':'<div class="img-thumb">无图</div>';
+  var thumb=val?'<div class="img-thumb"><img src="'+escAttr(val)+'" alt=""></div>':'<div class="img-thumb">无图</div>';
   return'<div class="ap-field"><label>'+label+'</label>'+
     '<div class="img-widget" data-img-single="'+escAttr(path)+'" data-img-folder="'+escAttr(folder)+'">'+
       '<div class="img-row">'+thumb+
@@ -3241,7 +3241,7 @@ function imgField(path,label,val,folder){
 function imgListField(path,label,arr,folder){
   arr=arr||[];
   var items=arr.map(function(s,idx){
-    return'<div class="img-item"><img src="'+escAttr(s)+'"><button type="button" class="img-del" data-img-list-remove="'+escAttr(path)+'" data-idx="'+idx+'">×</button></div>';
+    return'<div class="img-item"><img src="'+escAttr(s)+'" alt=""><button type="button" class="img-del" data-img-list-remove="'+escAttr(path)+'" data-idx="'+idx+'">×</button></div>';
   }).join("");
   var ta=arr.join("\n");
   return'<div class="ap-field"><label>'+label+'</label>'+
@@ -3272,7 +3272,7 @@ function mediaListField(path,label,arr,folderImg,folderVideo){
     var src=escAttr(m.src||"");
     var preview=(m.type==="video")
       ? '<video src="'+src+'" muted loop playsinline style="max-width:100%;max-height:100%;"></video>'
-      : '<img src="'+src+'" style="max-width:100%;max-height:100%;">';
+      : '<img src="'+src+'" alt="" style="max-width:100%;max-height:100%;">';
     return'<div class="media-item" data-idx="'+idx+'">'+preview+
       '<button type="button" class="media-del" data-media-remove="'+escAttr(path)+'" data-idx="'+idx+'">×</button>'+
       '<span class="media-type">'+(m.type==="video"?"视频":"图片")+'</span></div>';
@@ -3578,7 +3578,7 @@ function openBlockEditor(type,label){
         if(b.type==="image"){
           inner='<div class="ap-field"><label>图片（上传或填路径）</label>'+
             '<div class="img-upload" data-upload="news.'+i+'.blocks.'+j+'.src">点击选择图片 / 拖拽到此处'+
-            (b.src?'<img class="img-preview" src="'+escAttr(b.src)+'">':'')+
+            (b.src?'<img class="img-preview" src="'+escAttr(b.src)+'" alt="">':'')+
             '<input type="file" accept="image/*" hidden></div></div>';
         } else if(b.type==="video"){
           inner='<div class="ap-field"><label>视频 URL（mp4/webm，建议先上传到 images/news/）</label>'+
@@ -4217,7 +4217,7 @@ function handleAvatarUpload(file, memberIndex){
   compressImage(file, 512, 0.82, function(dataUrl){
     var base64=dataUrl.split(",")[1];
     var prev=beBody.querySelector('[data-avatar-preview="'+memberIndex+'"]');
-    if(prev){ prev.innerHTML='<img src="'+dataUrl+'">'; }
+    if(prev){ prev.innerHTML='<img src="'+dataUrl+'" alt="">'; }
     showToast("正在上传头像…");
     uploadFileToRepo("images/members/"+id+".jpg", base64, function(url){
       // 图片被 Caddy 标记为 immutable 长期缓存；换图必须换 URL，否则浏览器一直用旧的 404
@@ -5505,7 +5505,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 </style>
 
 <script src="viewcount.js"></script>
-<script src="js/assistant-config.js"></script>
-<script src="js/assistant.js?v=20261229c"></script>
+<script src="js/assistant-config.js?v=20261229d"></script>
+<script src="js/assistant.js?v=20261229d"></script>
 </body>
 </html>
