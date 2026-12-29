@@ -12,13 +12,21 @@
       send: 'Send', close: 'Close', open: 'Open lab assistant', welcome: 'Hi! I can help you find members, news, software and research in this lab.',
       quick: ['Lab software', 'Principal Investigator', 'Recent talks', 'Contact us'],
       view: 'Open ↗', sections: 'Browse sections', more: 'Try another keyword or jump to:',
-      none: 'No exact match found.', thinking: 'Thinking…', aiNote: 'AI · based on lab data'
+      none: 'No exact match found.', thinking: 'Thinking…', aiNote: 'AI · based on lab data',
+      aiOn: 'Local AI: on', aiOff: 'Enable local AI', aiLoad: 'Loading model…',
+      aiReady: 'Local AI ready · runs in your browser', aiFail: 'Local AI unavailable; using site search.',
+      localNote: 'Local AI · generated in your browser, verify with links below',
+      noGpu: 'WebGPU is required for local AI; using site search.'
     } : {
       title: '实验室助手', sub: '基于站内内容 · 即问即答', placeholder: '问问实验室…',
       send: '发送', close: '关闭', open: '打开实验室助手', welcome: '你好！可以问我团队成员、最新动态、软件下载、研究方向和联系方式。',
       quick: ['实验室有哪些软件？', '梁元可教授简介', '近期学术报告', '如何加入团队？'],
       view: '查看详情 ↗', sections: '快速跳转', more: '换个关键词试试，或直接前往：',
-      none: '暂未找到精确匹配。', thinking: '正在思考…', aiNote: 'AI 回答 · 依据站内资料'
+      none: '暂未找到精确匹配。', thinking: '正在思考…', aiNote: 'AI 回答 · 依据站内资料',
+      aiOn: '本地 AI · 已开启', aiOff: '启用本地 AI', aiLoad: '正在加载模型…',
+      aiReady: '本地 AI 就绪 · 在您的浏览器内运行', aiFail: '本地 AI 暂不可用，已使用站内检索。',
+      localNote: '本地 AI 生成，仅供参考 · 请以下方站内链接为准',
+      noGpu: '当前浏览器不支持 WebGPU，继续使用站内检索。'
     };
 
   function esc(s) {
@@ -44,8 +52,26 @@
 
   var D = window.__DATA || window.__ASSISTANT_DATA__ || {};
   var AI_URL = (window.__LAB_AI_CONFIG__ && window.__LAB_AI_CONFIG__.endpoint) || '';
+  var WEBLLM_CDN = 'https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.86/+esm';
+  var MODEL_F16 = 'Qwen2.5-0.5B-Instruct-q4f16_1-MLC';
+  var MODEL_F32 = 'Qwen2.5-0.5B-Instruct-q4f32_1-MLC';
   var history = [];
   var items = [];
+
+  function buildKnowledge() {
+    var lines = ['站点：i-Microbiome Lab（https://liang-lab.cn）智能微生态与生物制造实验室。只依据以下资料回答，不确定就说不知道，不要编造人名、版本号、奖项或链接。'];
+    (D.members || []).forEach(function (m) {
+      lines.push('成员：' + plain(joinText(m.nameZh, m.nameEn, m.roleZh, m.roleEn, (m.bioZh || '').slice(0, 90)), 160));
+    });
+    (D.software || []).forEach(function (s) {
+      lines.push('软件：' + plain(joinText(s.nameZh, s.nameEn, s.version), 100));
+    });
+    (D.news || []).slice(0, 10).forEach(function (n) {
+      lines.push('动态：' + plain(joinText(n.date || (n.month + '.' + n.day), n.titleZh, n.titleEn), 110));
+    });
+    if (D.contact) lines.push('联系：' + plain(JSON.stringify(D.contact).replace(/[{}\[\]"]/g, ' '), 180));
+    return lines.join('\n').slice(0, 2600);
+  }
 
   function buildIndex() {
     items = [];
@@ -223,7 +249,11 @@
     '.la-head img{width:26px;height:26px;object-fit:contain}',
     '.la-head h2{font-size:15px;font-weight:600;margin:0;line-height:1.25;color:var(--text-color)}',
     '.la-head p{font-size:11px;margin:1px 0 0;color:var(--light-text-color)}',
-    '.la-close{margin-left:auto;background:none;border:0;color:var(--light-text-color);font-size:20px;line-height:1;cursor:pointer;padding:2px 6px}',
+    '.la-close{background:none;border:0;color:var(--light-text-color);font-size:20px;line-height:1;cursor:pointer;padding:2px 6px}',
+    '.la-mode{margin-left:auto;font-size:11px;padding:4px 8px;border:1px solid var(--border-color);border-radius:7px;background:var(--section-bg);color:var(--light-text-color);cursor:pointer;white-space:nowrap}',
+    '.la-mode.on{border-color:var(--primary);color:var(--primary)}',
+    '.la-status{font-size:11px;line-height:1.4;padding:6px 14px;border-bottom:1px solid var(--border-color);color:var(--light-text-color);display:none}',
+    '.la-status.show{display:block}',
     '.la-body{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px}',
     '.la-quick{display:flex;flex-wrap:wrap;gap:6px}',
     '.la-quick button{font-size:12px;padding:5px 9px;border:1px solid var(--border-color);border-radius:8px;background:var(--section-bg);color:var(--text-color);cursor:pointer;transition:border-color .2s}',
@@ -269,7 +299,9 @@
     panel.setAttribute('aria-label', T.title);
     panel.innerHTML =
       '<div class="la-head"><img src="' + esc(logo) + '" alt=""><div><h2>' + T.title + '</h2><p>' + T.sub + '</p></div>' +
+      '<button class="la-mode" type="button">' + T.aiOff + '</button>' +
       '<button class="la-close" type="button" aria-label="' + T.close + '">×</button></div>' +
+      '<div class="la-status"></div>' +
       '<div class="la-body"><div class="la-msg la-bot">' + T.welcome + '</div>' +
       '<div class="la-quick">' + T.quick.map(function (q) { return '<button type="button">' + esc(q) + '</button>'; }).join('') + '</div></div>' +
       '<form class="la-foot"><input type="text" placeholder="' + T.placeholder + '" aria-label="' + T.placeholder + '" maxlength="120">' +
@@ -279,6 +311,61 @@
     document.body.appendChild(ball);
     var body = panel.querySelector('.la-body');
     var input = panel.querySelector('.la-foot input');
+    var modeBtn = panel.querySelector('.la-mode');
+    var statusBar = panel.querySelector('.la-status');
+    var localAI = { state: 'off', engine: null };
+    var knowledge = buildKnowledge();
+
+    function setStatus(text) {
+      if (text) { statusBar.textContent = text; statusBar.classList.add('show'); }
+      else { statusBar.textContent = ''; statusBar.classList.remove('show'); }
+    }
+    function setMode(state, text) {
+      localAI.state = state;
+      modeBtn.textContent = state === 'on' ? T.aiOn : T.aiOff;
+      modeBtn.classList.toggle('on', state === 'on');
+      if (text) setStatus(text);
+      else if (state === 'on') setStatus(T.aiReady);
+      else setStatus('');
+    }
+    async function loadLocalAI() {
+      if (localAI.state === 'on') { setMode('off'); return; }
+      if (localAI.state === 'loading') return;
+      if (!navigator.gpu) { setStatus(T.noGpu); return; }
+      setMode('loading', T.aiLoad + ' (≈300–420 MB)');
+      try {
+        var adapter = await navigator.gpu.requestAdapter();
+        if (!adapter) throw new Error('no gpu adapter');
+        var modelId = adapter.features.has('shader-f16') ? MODEL_F16 : MODEL_F32;
+        var mod = await import(WEBLLM_CDN);
+        var engine = await mod.CreateMLCEngine(modelId, {
+          initProgressCallback: function (p) {
+            var pct = p && typeof p.progress === 'number' ? Math.round(p.progress * 100) : 0;
+            setStatus(T.aiLoad + ' ' + pct + '%');
+          }
+        });
+        localAI.engine = engine;
+        setMode('on');
+      } catch (e) {
+        setMode('off', T.aiFail);
+      }
+    }
+    function askLocal(q) {
+      var msgs = [{ role: 'system', content: knowledge }]
+        .concat(history.slice(0, -1).slice(-7).map(function (h) {
+          return { role: h.role === 'user' ? 'user' : 'assistant', content: String(h.content || '').slice(0, 300) };
+        }))
+        .concat([{ role: 'user', content: q }]);
+      return Promise.race([
+        localAI.engine.chat.completions.create({ messages: msgs, max_tokens: 180, temperature: 0.2, stream: false }),
+        new Promise(function (_, rej) { setTimeout(function () { rej(new Error('timeout')); }, 60000); })
+      ]).then(function (res) {
+        var a = res && res.choices && res.choices[0] && res.choices[0].message && res.choices[0].message.content;
+        a = String(a || '').trim();
+        if (!a) throw new Error('empty');
+        return a;
+      });
+    }
 
     function scrollEnd() { body.scrollTop = body.scrollHeight; }
     function toggle(force) {
@@ -346,6 +433,27 @@
       history.push({ role: 'user', content: q });
       if (history.length > 8) history = history.slice(-8);
 
+      if (localAI.state === 'on' && localAI.engine) {
+        var waitLocal = document.createElement('div');
+        waitLocal.className = 'la-msg la-bot';
+        waitLocal.textContent = T.thinking;
+        body.appendChild(waitLocal);
+        scrollEnd();
+        askLocal(q).then(function (a) {
+          waitLocal.textContent = a;
+          appendLinks(waitLocal, search(q));
+          history.push({ role: 'assistant', content: a.slice(0, 300) });
+          var n = document.createElement('p');
+          n.className = 'la-note';
+          n.textContent = T.localNote;
+          waitLocal.appendChild(n);
+          scrollEnd();
+        }).catch(function () {
+          if (waitLocal.parentNode) waitLocal.parentNode.removeChild(waitLocal);
+          renderLocal(q);
+        });
+        return;
+      }
       if (!AI_URL) { renderLocal(q); return; }
 
       var wait = document.createElement('div');
@@ -382,6 +490,7 @@
     }
 
     ball.addEventListener('click', function () { toggle(); });
+    modeBtn.addEventListener('click', loadLocalAI);
     panel.querySelector('.la-close').addEventListener('click', function () { toggle(false); ball.focus(); });
     panel.querySelectorAll('.la-quick button').forEach(function (b) {
       b.addEventListener('click', function () { answer(b.textContent); });
